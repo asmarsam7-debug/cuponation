@@ -71,7 +71,7 @@ const pinInput=document.getElementById('pinInput');
 // El acceso se cierra al concluir noviembre 2026 en la zona horaria de Ciudad de México.
 const isExpired=()=>{
  const d=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Mexico_City',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
- return d>='2026-12-01';
+ return d>='2026-12-06';
 };
 if(isExpired()){
  const input=document.getElementById('pinInput');
