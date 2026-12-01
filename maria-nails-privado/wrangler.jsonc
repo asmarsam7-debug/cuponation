@@ -10,7 +10,7 @@
   },
   "vars": {
     "PUBLIC_ORIGIN": "https://privado.themarianails.com",
-    "ENABLED": "true",
+    "ENABLED": "false",
     "MAIL_FROM": "Acceso privado <contacto@themarianails.com>",
     "OWNER_EMAIL": "zelqoza@gmail.com",
     "RECEIPT_COPY_EMAIL": "liralitmex@gmail.com",
